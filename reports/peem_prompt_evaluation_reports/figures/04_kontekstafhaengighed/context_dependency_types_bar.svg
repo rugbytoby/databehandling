@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<title>Former for kontekstafhængighed</title>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #4b5563; }
+.label { font-size: 13px; }
+.small { font-size: 12px; fill: #4b5563; }
+.axis { stroke: #9ca3af; stroke-width: 1; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.panel { fill: #f8fafc; stroke: #d1d5db; stroke-width: 1; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f3f4f6" />
+<text class="title" x="40" y="40">Former for kontekstafhængighed</text>
+<text class="subtitle" x="40" y="62">Kategorierne overlapper. En prompt kan derfor tælle med i mere end én kategori.</text>
+<rect class="panel" x="90" y="100" width="820" height="300" rx="8" />
+<line class="grid" x1="90" y1="400.00" x2="910" y2="400.00" />
+<text class="small" x="78" y="404.00" text-anchor="end">0</text>
+<line class="grid" x1="90" y1="357.14" x2="910" y2="357.14" />
+<text class="small" x="78" y="361.14" text-anchor="end">5</text>
+<line class="grid" x1="90" y1="314.29" x2="910" y2="314.29" />
+<text class="small" x="78" y="318.29" text-anchor="end">10</text>
+<line class="grid" x1="90" y1="271.43" x2="910" y2="271.43" />
+<text class="small" x="78" y="275.43" text-anchor="end">15</text>
+<line class="grid" x1="90" y1="228.57" x2="910" y2="228.57" />
+<text class="small" x="78" y="232.57" text-anchor="end">20</text>
+<line class="grid" x1="90" y1="185.71" x2="910" y2="185.71" />
+<text class="small" x="78" y="189.71" text-anchor="end">25</text>
+<line class="grid" x1="90" y1="142.86" x2="910" y2="142.86" />
+<text class="small" x="78" y="146.86" text-anchor="end">30</text>
+<line class="grid" x1="90" y1="100.00" x2="910" y2="100.00" />
+<text class="small" x="78" y="104.00" text-anchor="end">35</text>
+<rect x="195.00" y="245.71" width="90" height="154.29" fill="#2563eb" />
+<text class="label" x="240" y="235.71" text-anchor="middle">18</text>
+<text class="small" x="240" y="219.71" text-anchor="middle">(17.5 %)</text>
+<text class="small" x="240" y="428" text-anchor="middle">Vedhæftede billeder/</text>
+<text class="small" x="240" y="444" text-anchor="middle">skærmbilleder/uploads</text>
+<rect x="455.00" y="142.86" width="90" height="257.14" fill="#d97706" />
+<text class="label" x="500" y="132.86" text-anchor="middle">30</text>
+<text class="small" x="500" y="116.86" text-anchor="middle">(29.1 %)</text>
+<text class="small" x="500" y="428" text-anchor="middle">Valgte UI-elementer</text>
+<text class="small" x="500" y="444" text-anchor="middle"> i værktøjet</text>
+<rect x="715.00" y="271.43" width="90" height="128.57" fill="#059669" />
+<text class="label" x="760" y="261.43" text-anchor="middle">15</text>
+<text class="small" x="760" y="245.43" text-anchor="middle">(14.6 %)</text>
+<text class="small" x="760" y="428" text-anchor="middle">Deiktiske/visuelt</text>
+<text class="small" x="760" y="444" text-anchor="middle"> afhængige formuleringer</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580">
+<title>Alle tre promptkriterier - gennemsnitlig udvikling</title>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.small { font-size: 12px; }
+.label { font-size: 14px; font-weight: 600; }
+.title { font-size: 20px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #4b5563; }
+.axis { stroke: #9ca3af; stroke-width: 1; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.panel { fill: #f8fafc; stroke: #d1d5db; stroke-width: 1; }
+.legend { font-size: 12px; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f3f4f6" />
+<text class="title" x="40" y="38">Alle tre promptkriterier - gennemsnitlig udvikling</text>
+<text class="subtitle" x="40" y="60">Alle grupper er normaliseret til 0-100% af forløbet. Figuren viser gennemsnitlig udvikling for clarity and structure, linguistic quality og fairness.</text>
+<rect class="panel" x="120" y="90" width="950" height="350" rx="8" />
+<line class="grid" x1="120" y1="440.00" x2="1070" y2="440.00" />
+<text class="small" x="110" y="444.00" text-anchor="end">1</text>
+<line class="grid" x1="120" y1="352.50" x2="1070" y2="352.50" />
+<text class="small" x="110" y="356.50" text-anchor="end">2</text>
+<line class="grid" x1="120" y1="265.00" x2="1070" y2="265.00" />
+<text class="small" x="110" y="269.00" text-anchor="end">3</text>
+<line class="grid" x1="120" y1="177.50" x2="1070" y2="177.50" />
+<text class="small" x="110" y="181.50" text-anchor="end">4</text>
+<line class="grid" x1="120" y1="90.00" x2="1070" y2="90.00" />
+<text class="small" x="110" y="94.00" text-anchor="end">5</text>
+<line class="grid" x1="120.00" y1="90" x2="120.00" y2="440" />
+<text class="small" x="120.00" y="458" text-anchor="middle">0%</text>
+<line class="grid" x1="215.00" y1="90" x2="215.00" y2="440" />
+<text class="small" x="215.00" y="458" text-anchor="middle">10%</text>
+<line class="grid" x1="310.00" y1="90" x2="310.00" y2="440" />
+<text class="small" x="310.00" y="458" text-anchor="middle">20%</text>
+<line class="grid" x1="405.00" y1="90" x2="405.00" y2="440" />
+<text class="small" x="405.00" y="458" text-anchor="middle">30%</text>
+<line class="grid" x1="500.00" y1="90" x2="500.00" y2="440" />
+<text class="small" x="500.00" y="458" text-anchor="middle">40%</text>
+<line class="grid" x1="595.00" y1="90" x2="595.00" y2="440" />
+<text class="small" x="595.00" y="458" text-anchor="middle">50%</text>
+<line class="grid" x1="690.00" y1="90" x2="690.00" y2="440" />
+<text class="small" x="690.00" y="458" text-anchor="middle">60%</text>
+<line class="grid" x1="785.00" y1="90" x2="785.00" y2="440" />
+<text class="small" x="785.00" y="458" text-anchor="middle">70%</text>
+<line class="grid" x1="880.00" y1="90" x2="880.00" y2="440" />
+<text class="small" x="880.00" y="458" text-anchor="middle">80%</text>
+<line class="grid" x1="975.00" y1="90" x2="975.00" y2="440" />
+<text class="small" x="975.00" y="458" text-anchor="middle">90%</text>
+<line class="grid" x1="1070.00" y1="90" x2="1070.00" y2="440" />
+<text class="small" x="1070.00" y="458" text-anchor="middle">100%</text>
+<line class="axis" x1="120" y1="440" x2="1070" y2="440" />
+<line class="axis" x1="120" y1="90" x2="120" y2="440" />
+<line x1="120" y1="210.35" x2="1070" y2="210.35" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<line x1="120" y1="296.98" x2="1070" y2="296.98" stroke="#d97706" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<line x1="120" y1="169.65" x2="1070" y2="169.65" stroke="#059669" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<path d="M 120.00 206.67 L 167.50 192.08 L 215.00 177.50 L 262.50 184.79 L 310.00 192.08 L 357.50 228.54 L 405.00 237.29 L 452.50 213.96 L 500.00 206.67 L 547.50 192.08 L 595.00 221.25 L 642.50 209.58 L 690.00 209.58 L 737.50 213.23 L 785.00 212.50 L 832.50 206.67 L 880.00 215.42 L 927.50 203.75 L 975.00 218.33 L 1022.50 224.90 L 1070.00 250.42" fill="none" stroke="#2563eb" stroke-width="3" />
+<circle cx="120.00" cy="206.67" r="3" fill="#2563eb" />
+<circle cx="167.50" cy="192.08" r="3" fill="#2563eb" />
+<circle cx="215.00" cy="177.50" r="3" fill="#2563eb" />
+<circle cx="262.50" cy="184.79" r="3" fill="#2563eb" />
+<circle cx="310.00" cy="192.08" r="3" fill="#2563eb" />
+<circle cx="357.50" cy="228.54" r="3" fill="#2563eb" />
+<circle cx="405.00" cy="237.29" r="3" fill="#2563eb" />
+<circle cx="452.50" cy="213.96" r="3" fill="#2563eb" />
+<circle cx="500.00" cy="206.67" r="3" fill="#2563eb" />
+<circle cx="547.50" cy="192.08" r="3" fill="#2563eb" />
+<circle cx="595.00" cy="221.25" r="3" fill="#2563eb" />
+<circle cx="642.50" cy="209.58" r="3" fill="#2563eb" />
+<circle cx="690.00" cy="209.58" r="3" fill="#2563eb" />
+<circle cx="737.50" cy="213.23" r="3" fill="#2563eb" />
+<circle cx="785.00" cy="212.50" r="3" fill="#2563eb" />
+<circle cx="832.50" cy="206.67" r="3" fill="#2563eb" />
+<circle cx="880.00" cy="215.42" r="3" fill="#2563eb" />
+<circle cx="927.50" cy="203.75" r="3" fill="#2563eb" />
+<circle cx="975.00" cy="218.33" r="3" fill="#2563eb" />
+<circle cx="1022.50" cy="224.90" r="3" fill="#2563eb" />
+<circle cx="1070.00" cy="250.42" r="3" fill="#2563eb" />
+<path d="M 120.00 308.75 L 167.50 275.94 L 215.00 254.79 L 262.50 300.73 L 310.00 308.75 L 357.50 294.17 L 405.00 273.75 L 452.50 286.15 L 500.00 300.00 L 547.50 297.81 L 595.00 323.33 L 642.50 322.60 L 690.00 314.58 L 737.50 312.40 L 785.00 288.33 L 832.50 290.52 L 880.00 308.75 L 927.50 294.90 L 975.00 308.75 L 1022.50 277.40 L 1070.00 294.17" fill="none" stroke="#d97706" stroke-width="3" />
+<circle cx="120.00" cy="308.75" r="3" fill="#d97706" />
+<circle cx="167.50" cy="275.94" r="3" fill="#d97706" />
+<circle cx="215.00" cy="254.79" r="3" fill="#d97706" />
+<circle cx="262.50" cy="300.73" r="3" fill="#d97706" />
+<circle cx="310.00" cy="308.75" r="3" fill="#d97706" />
+<circle cx="357.50" cy="294.17" r="3" fill="#d97706" />
+<circle cx="405.00" cy="273.75" r="3" fill="#d97706" />
+<circle cx="452.50" cy="286.15" r="3" fill="#d97706" />
+<circle cx="500.00" cy="300.00" r="3" fill="#d97706" />
+<circle cx="547.50" cy="297.81" r="3" fill="#d97706" />
+<circle cx="595.00" cy="323.33" r="3" fill="#d97706" />
+<circle cx="642.50" cy="322.60" r="3" fill="#d97706" />
+<circle cx="690.00" cy="314.58" r="3" fill="#d97706" />
+<circle cx="737.50" cy="312.40" r="3" fill="#d97706" />
+<circle cx="785.00" cy="288.33" r="3" fill="#d97706" />
+<circle cx="832.50" cy="290.52" r="3" fill="#d97706" />
+<circle cx="880.00" cy="308.75" r="3" fill="#d97706" />
+<circle cx="927.50" cy="294.90" r="3" fill="#d97706" />
+<circle cx="975.00" cy="308.75" r="3" fill="#d97706" />
+<circle cx="1022.50" cy="277.40" r="3" fill="#d97706" />
+<circle cx="1070.00" cy="294.17" r="3" fill="#d97706" />
+<path d="M 120.00 162.92 L 167.50 148.33 L 215.00 152.71 L 262.50 157.08 L 310.00 177.50 L 357.50 173.85 L 405.00 158.54 L 452.50 181.88 L 500.00 165.83 L 547.50 173.85 L 595.00 170.21 L 642.50 165.10 L 690.00 154.17 L 737.50 183.33 L 785.00 157.08 L 832.50 192.08 L 880.00 200.83 L 927.50 184.06 L 975.00 162.92 L 1022.50 162.92 L 1070.00 177.50" fill="none" stroke="#059669" stroke-width="3" />
+<circle cx="120.00" cy="162.92" r="3" fill="#059669" />
+<circle cx="167.50" cy="148.33" r="3" fill="#059669" />
+<circle cx="215.00" cy="152.71" r="3" fill="#059669" />
+<circle cx="262.50" cy="157.08" r="3" fill="#059669" />
+<circle cx="310.00" cy="177.50" r="3" fill="#059669" />
+<circle cx="357.50" cy="173.85" r="3" fill="#059669" />
+<circle cx="405.00" cy="158.54" r="3" fill="#059669" />
+<circle cx="452.50" cy="181.88" r="3" fill="#059669" />
+<circle cx="500.00" cy="165.83" r="3" fill="#059669" />
+<circle cx="547.50" cy="173.85" r="3" fill="#059669" />
+<circle cx="595.00" cy="170.21" r="3" fill="#059669" />
+<circle cx="642.50" cy="165.10" r="3" fill="#059669" />
+<circle cx="690.00" cy="154.17" r="3" fill="#059669" />
+<circle cx="737.50" cy="183.33" r="3" fill="#059669" />
+<circle cx="785.00" cy="157.08" r="3" fill="#059669" />
+<circle cx="832.50" cy="192.08" r="3" fill="#059669" />
+<circle cx="880.00" cy="200.83" r="3" fill="#059669" />
+<circle cx="927.50" cy="184.06" r="3" fill="#059669" />
+<circle cx="975.00" cy="162.92" r="3" fill="#059669" />
+<circle cx="1022.50" cy="162.92" r="3" fill="#059669" />
+<circle cx="1070.00" cy="177.50" r="3" fill="#059669" />
+<line x1="140" y1="480" x2="164" y2="480" stroke="#2563eb" stroke-width="3" />
+<text class="legend" x="172" y="484" text-anchor="start">Clarity and structure</text>
+<line x1="290" y1="480" x2="314" y2="480" stroke="#d97706" stroke-width="3" />
+<text class="legend" x="322" y="484" text-anchor="start">Linguistic quality</text>
+<line x1="440" y1="480" x2="464" y2="480" stroke="#059669" stroke-width="3" />
+<text class="legend" x="472" y="484" text-anchor="start">Fairness</text>
+<text class="small" x="860" y="480">Clarity start: 3.67, slut: 3.17</text>
+<text class="small" x="860" y="498">Linguistic start: 2.50, slut: 2.67</text>
+<text class="small" x="860" y="516">Fairness start: 4.17, slut: 4.00</text>
+</svg>

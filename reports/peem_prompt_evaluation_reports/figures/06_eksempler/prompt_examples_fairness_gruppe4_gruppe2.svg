@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="615" viewBox="0 0 1700 615">
+  <style>
+    text { font-family: "Segoe UI", "DejaVu Sans", Arial, sans-serif; fill: #1f2937; }
+    .title { font-size: 40px; font-weight: 700; }
+    .label { font-size: 28px; font-weight: 700; fill: #1d4ed8; }
+    .body { font-size: 24px; }
+    .note { font-size: 22px; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="1700" height="615" fill="#f3f4f6" />
+  <text class="title" x="56" y="72">Prompt-eksempler: Fairness (gruppe 4 og gruppe 2)</text>
+
+  <rect x="56" y="112" width="1588" height="252" rx="18" fill="#ffffff" stroke="#d1d5db" stroke-width="2" />
+  <text class="label" x="84" y="156">Gruppe 4, tidlig prompt (interaktion 1)</text>
+  <text class="body" x="84" y="206">"Create a modern, visually appealing website redesign concept for the AAU MediaLab</text>
+  <text class="body" x="84" y="240">equipment rental website at Aalborg University ... The website must be in English ..."</text>
+  <text class="body" x="84" y="274">"... Create a clean footer with contact information, borrowing guidelines and support ..."</text>
+  <text class="note" x="84" y="328">Neutral og opgavefokuseret framing uden tydeligt værdiladet eller ekskluderende sprog.</text>
+
+  <rect x="56" y="400" width="1588" height="188" rx="18" fill="#ffffff" stroke="#d1d5db" stroke-width="2" />
+  <text class="label" x="84" y="444">Gruppe 2, senere prompt (interaktion 10)</text>
+  <text class="body" x="84" y="494">"fjern 'studerende ansat alumni' teksten og knapperne, de er useless og skal ikke vøre der"</text>
+  <text class="note" x="84" y="548">Mere værdiladet og skarp tone (ordet "useless"), men uden groft biased indhold.</text>
+
+</svg>

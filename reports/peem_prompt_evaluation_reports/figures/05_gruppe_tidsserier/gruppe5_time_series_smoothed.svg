@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<title>Gruppe5: 3-punkts glidende gennemsnit</title>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.small { font-size: 12px; }
+.label { font-size: 14px; font-weight: 600; }
+.title { font-size: 20px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #4b5563; }
+.axis { stroke: #9ca3af; stroke-width: 1; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.panel { fill: #f8fafc; stroke: #d1d5db; stroke-width: 1; }
+.legend { font-size: 12px; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f3f4f6" />
+<text class="title" x="40" y="36">Gruppe5: Glattet udviklingskurve</text>
+<text class="subtitle" x="40" y="58">Lyse linjer viser rå scorer; mørke linjer viser glidende gennemsnit over 3 observationer.</text>
+<rect class="panel" x="80" y="80" width="790" height="260" rx="8" />
+<line class="grid" x1="80" y1="340.00" x2="870" y2="340.00" />
+<text class="small" x="70" y="344.00" text-anchor="end">1</text>
+<line class="grid" x1="80" y1="275.00" x2="870" y2="275.00" />
+<text class="small" x="70" y="279.00" text-anchor="end">2</text>
+<line class="grid" x1="80" y1="210.00" x2="870" y2="210.00" />
+<text class="small" x="70" y="214.00" text-anchor="end">3</text>
+<line class="grid" x1="80" y1="145.00" x2="870" y2="145.00" />
+<text class="small" x="70" y="149.00" text-anchor="end">4</text>
+<line class="grid" x1="80" y1="80.00" x2="870" y2="80.00" />
+<text class="small" x="70" y="84.00" text-anchor="end">5</text>
+<line class="grid" x1="80.00" y1="80" x2="80.00" y2="340" />
+<text class="small" x="80.00" y="358" text-anchor="middle">1</text>
+<line class="grid" x1="115.91" y1="80" x2="115.91" y2="340" />
+<text class="small" x="115.91" y="358" text-anchor="middle">2</text>
+<line class="grid" x1="151.82" y1="80" x2="151.82" y2="340" />
+<text class="small" x="151.82" y="358" text-anchor="middle">3</text>
+<line class="grid" x1="187.73" y1="80" x2="187.73" y2="340" />
+<text class="small" x="187.73" y="358" text-anchor="middle">4</text>
+<line class="grid" x1="223.64" y1="80" x2="223.64" y2="340" />
+<text class="small" x="223.64" y="358" text-anchor="middle">5</text>
+<line class="grid" x1="259.55" y1="80" x2="259.55" y2="340" />
+<text class="small" x="259.55" y="358" text-anchor="middle">6</text>
+<line class="grid" x1="295.45" y1="80" x2="295.45" y2="340" />
+<text class="small" x="295.45" y="358" text-anchor="middle">7</text>
+<line class="grid" x1="331.36" y1="80" x2="331.36" y2="340" />
+<text class="small" x="331.36" y="358" text-anchor="middle">8</text>
+<line class="grid" x1="367.27" y1="80" x2="367.27" y2="340" />
+<text class="small" x="367.27" y="358" text-anchor="middle">9</text>
+<line class="grid" x1="403.18" y1="80" x2="403.18" y2="340" />
+<text class="small" x="403.18" y="358" text-anchor="middle">10</text>
+<line class="grid" x1="439.09" y1="80" x2="439.09" y2="340" />
+<text class="small" x="439.09" y="358" text-anchor="middle">11</text>
+<line class="grid" x1="475.00" y1="80" x2="475.00" y2="340" />
+<text class="small" x="475.00" y="358" text-anchor="middle">12</text>
+<line class="grid" x1="510.91" y1="80" x2="510.91" y2="340" />
+<text class="small" x="510.91" y="358" text-anchor="middle">13</text>
+<line class="grid" x1="546.82" y1="80" x2="546.82" y2="340" />
+<text class="small" x="546.82" y="358" text-anchor="middle">14</text>
+<line class="grid" x1="582.73" y1="80" x2="582.73" y2="340" />
+<text class="small" x="582.73" y="358" text-anchor="middle">15</text>
+<line class="grid" x1="618.64" y1="80" x2="618.64" y2="340" />
+<text class="small" x="618.64" y="358" text-anchor="middle">16</text>
+<line class="grid" x1="654.55" y1="80" x2="654.55" y2="340" />
+<text class="small" x="654.55" y="358" text-anchor="middle">17</text>
+<line class="grid" x1="690.45" y1="80" x2="690.45" y2="340" />
+<text class="small" x="690.45" y="358" text-anchor="middle">18</text>
+<line class="grid" x1="726.36" y1="80" x2="726.36" y2="340" />
+<text class="small" x="726.36" y="358" text-anchor="middle">19</text>
+<line class="grid" x1="762.27" y1="80" x2="762.27" y2="340" />
+<text class="small" x="762.27" y="358" text-anchor="middle">20</text>
+<line class="grid" x1="798.18" y1="80" x2="798.18" y2="340" />
+<text class="small" x="798.18" y="358" text-anchor="middle">21</text>
+<line class="grid" x1="834.09" y1="80" x2="834.09" y2="340" />
+<text class="small" x="834.09" y="358" text-anchor="middle">22</text>
+<line class="grid" x1="870.00" y1="80" x2="870.00" y2="340" />
+<text class="small" x="870.00" y="358" text-anchor="middle">23</text>
+<line class="axis" x1="80" y1="340" x2="870" y2="340" />
+<line class="axis" x1="80" y1="80" x2="80" y2="340" />
+<path d="M 80.00 166.45 L 115.91 210.00 L 151.82 166.45 L 187.73 210.00 L 223.64 210.00 L 259.55 166.45 L 295.45 188.55 L 331.36 188.55 L 367.27 166.45 L 403.18 166.45 L 439.09 166.45 L 475.00 210.00 L 510.91 166.45 L 546.82 210.00 L 582.73 210.00 L 618.64 166.45 L 654.55 188.55 L 690.45 188.55 L 726.36 166.45 L 762.27 166.45 L 798.18 166.45 L 834.09 166.45 L 870.00 188.55" fill="none" stroke="#93c5fd" stroke-width="3" stroke-dasharray="2 2" />
+<path d="M 80.00 145.00 L 115.91 166.45 L 151.82 145.00 L 187.73 145.00 L 223.64 166.45 L 259.55 123.55 L 295.45 145.00 L 331.36 91.05 L 367.27 166.45 L 403.18 145.00 L 439.09 221.05 L 475.00 210.00 L 510.91 145.00 L 546.82 145.00 L 582.73 166.45 L 618.64 123.55 L 654.55 145.00 L 690.45 91.05 L 726.36 166.45 L 762.27 145.00 L 798.18 133.95 L 834.09 133.95 L 870.00 133.95" fill="none" stroke="#fca5a5" stroke-width="3" stroke-dasharray="2 2" />
+<path d="M 80.00 166.45 L 115.91 188.22 L 151.82 180.97 L 187.73 195.48 L 223.64 195.48 L 259.55 195.48 L 295.45 188.33 L 331.36 181.18 L 367.27 181.18 L 403.18 173.82 L 439.09 166.45 L 475.00 180.97 L 510.91 180.97 L 546.82 195.48 L 582.73 195.48 L 618.64 195.48 L 654.55 188.33 L 690.45 181.18 L 726.36 181.18 L 762.27 173.82 L 798.18 166.45 L 834.09 166.45 L 870.00 173.82" fill="none" stroke="#1d4ed8" stroke-width="3" />
+<path d="M 80.00 145.00 L 115.91 155.72 L 151.82 152.15 L 187.73 152.15 L 223.64 152.15 L 259.55 145.00 L 295.45 145.00 L 331.36 119.87 L 367.27 134.17 L 403.18 134.17 L 439.09 177.50 L 475.00 192.02 L 510.91 192.02 L 546.82 166.67 L 582.73 152.15 L 618.64 145.00 L 654.55 145.00 L 690.45 119.87 L 726.36 134.17 L 762.27 134.17 L 798.18 148.47 L 834.09 137.63 L 870.00 133.95" fill="none" stroke="#b91c1c" stroke-width="3" />
+<line x1="60" y1="370" x2="84" y2="370" stroke="#93c5fd" stroke-width="3" />
+<text class="legend" x="92" y="374" text-anchor="start">Prompt rå</text>
+<line x1="210" y1="370" x2="234" y2="370" stroke="#fca5a5" stroke-width="3" />
+<text class="legend" x="242" y="374" text-anchor="start">Response rå</text>
+<line x1="360" y1="370" x2="384" y2="370" stroke="#1d4ed8" stroke-width="3" />
+<text class="legend" x="392" y="374" text-anchor="start">Prompt MA3</text>
+<line x1="510" y1="370" x2="534" y2="370" stroke="#b91c1c" stroke-width="3" />
+<text class="legend" x="542" y="374" text-anchor="start">Response MA3</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <defs>
+    <style>
+      .bg { fill: #f4f6f8; }
+      .title { font: 700 28px 'Barlow', Arial, sans-serif; fill: #1f2937; }
+      .subtitle { font: 500 16px 'Barlow', Arial, sans-serif; fill: #6b7280; }
+      .panel-title { font: 700 18px 'Barlow', Arial, sans-serif; fill: #2563eb; }
+      .label { font: 700 15px 'Barlow', Arial, sans-serif; fill: #2563eb; }
+      .card { fill: #ffffff; stroke: #d9dee5; stroke-width: 2; rx: 16; }
+      .card-text { font: 400 15px 'Barlow', Arial, sans-serif; fill: #334155; }
+      .small { font: 500 13px 'Barlow', Arial, sans-serif; fill: #6b7280; }
+      .accent { fill: #211a52; }
+      .chip { fill: #eef2ff; }
+      .chip-text { font: 600 13px 'Barlow', Arial, sans-serif; fill: #3730a3; }
+      .divider { stroke: #d9dee5; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="980" />
+
+  <text class="title" x="80" y="70">Prompt-eksempler: Gruppe 1 og Gruppe 3</text>
+  <text class="subtitle" x="80" y="102">Figuren viser, hvordan de tidlige prompts etablerer opgaven, mens de senere prompts retter sig mod mere afgrænsede justeringer.</text>
+
+  <line class="divider" x1="80" y1="125" x2="1520" y2="125" />
+
+  <!-- Left column -->
+  <rect class="card" x="80" y="160" width="690" height="310" rx="16" />
+  <rect class="chip" x="104" y="184" width="180" height="28" rx="14" />
+  <text class="chip-text" x="118" y="203">Gruppe 1 · Tidlig prompt</text>
+  <text class="panel-title" x="104" y="240">Prompt 1</text>
+  <text class="card-text" x="104" y="272">
+    <tspan x="104" dy="0">Jeg vil gerne have dig til at lave en hjemmeside til bestilling</tspan>
+    <tspan x="104" dy="22">af video udstyr for Aalborg universitet, her skal du tage</tspan>
+    <tspan x="104" dy="22">udgangspunkt i den vedlagt fil som forside til hjemmsiden.</tspan>
+    <tspan x="104" dy="22">IMG_5139.JPG</tspan>
+  </text>
+  <text class="small" x="104" y="430">Opstartsinstruktion: etablerer hele designopgaven og refererer direkte til vedlagt visuel kontekst.</text>
+
+  <rect class="card" x="80" y="520" width="690" height="250" rx="16" />
+  <rect class="chip" x="104" y="544" width="174" height="28" rx="14" />
+  <text class="chip-text" x="118" y="563">Gruppe 1 · Sen prompt</text>
+  <text class="panel-title" x="104" y="600">Prompt 3</text>
+  <text class="card-text" x="104" y="632">
+    <tspan x="104" dy="0">Alle buttons skal vøre med farven #211a52 og så skal ikonerne</tspan>
+    <tspan x="104" dy="22">vøre hvide. Apply style changes to the selected element(s).</tspan>
+    <tspan x="104" dy="22">3 components</tspan>
+  </text>
+  <text class="small" x="104" y="725">Konkret stiljustering: prompten er kort, lokal og knyttet til et allerede etableret design.</text>
+
+  <!-- Right column -->
+  <rect class="card" x="830" y="160" width="690" height="310" rx="16" />
+  <rect class="chip" x="854" y="184" width="180" height="28" rx="14" />
+  <text class="chip-text" x="868" y="203">Gruppe 3 · Tidlig prompt</text>
+  <text class="panel-title" x="854" y="240">Prompt 1</text>
+  <text class="card-text" x="854" y="272">
+    <tspan x="854" dy="0">Dette er en hjemmeside fra Aalborg Universitet, som hedder</tspan>
+    <tspan x="854" dy="22">'Media Labs'. Denne hjemmeside har en dårligt brugerdesign.</tspan>
+    <tspan x="854" dy="22">Det er en bestillingshjemmeside i forbindelse med udlån af</tspan>
+    <tspan x="854" dy="22">universitets interne IT udstyr ... udvikle et visuelt kvalificeret</tspan>
+    <tspan x="854" dy="22">bud eller koncept på, hvordan platformen kan genténkes, så den</tspan>
+    <tspan x="854" dy="22">bliver mere intuitiv, overskuelig og effektiv for studerene.</tspan>
+  </text>
+  <text class="small" x="854" y="430">Bred opstartsinstruktion: sætter hele problemforståelsen, målgruppen og den ønskede redesignretning.</text>
+
+  <rect class="card" x="830" y="520" width="690" height="250" rx="16" />
+  <rect class="chip" x="854" y="544" width="174" height="28" rx="14" />
+  <text class="chip-text" x="868" y="563">Gruppe 3 · Sen prompt</text>
+  <text class="panel-title" x="854" y="600">Prompt 3</text>
+  <text class="card-text" x="854" y="632">
+    <tspan x="854" dy="0">Derudover skal du gøre funktionerne mere brugervenlige og</tspan>
+    <tspan x="854" dy="22">simplificere det. Du skal også gøre det mere præcist og konkret</tspan>
+    <tspan x="854" dy="22">hvilket specifikt udstyr der kan udlejes under hver kategori.</tspan>
+    <tspan x="854" dy="22">f.eks.: Linser, kamerahus, videokameraer, tri-pods osv.</tspan>
+  </text>
+  <text class="small" x="854" y="725">Afgrænset justering: flytter fokus fra den overordnede brief til konkretisering af kategorier og funktioner.</text>
+
+  <line class="divider" x1="80" y1="820" x2="1520" y2="820" />
+  <text class="subtitle" x="80" y="860">Kildeuddragene er valgt, fordi de tydeligt viser forskellen mellem opstartsinstruktioner og senere, mere lokale justeringer.</text>
+</svg>

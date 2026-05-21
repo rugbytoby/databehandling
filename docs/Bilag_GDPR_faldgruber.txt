@@ -1,0 +1,18 @@
+Bilag X.2: Overvejelser om potentielle GDPR-faldgruber ved brug af lokal LLM
+
+For at udvise fuld transparens og ansvarlighed har vi identificeret og vurderet følgende potentielle faldgruber i forhold til deling af prompts og data med en lokal Large Language Model (LLM) samt håndtering af personoplysninger i projektet:
+
+1. Personnavne
+I enkelte interaktioner optrøder fulde personnavne som "Søren Stagetorn" og "Kalle Mortensen". Selvom disse navne er fiktive, er personnavne generelt at betragte som personhenførbare oplysninger og dermed omfattet af GDPR. Vi har derfor nøje vurderet, at ingen reelle personoplysninger indgår i materialet, og at eventuelle navne ikke kan kobles til virkelige personer.
+
+2. Organisation og kontekst
+Der nøvnes ofte "Aalborg Universitet" og "AAU Media Lab". I kombination med andre oplysninger kan dette i visse tilfølde øge risikoen for identifikation. Vi har derfor sikret, at ingen oplysninger i materialet kan bruges til at identificere enkeltpersoner, og at konteksten alene ikke udgør en risiko.
+
+3. Billedreferencer
+Der henvises til specifikke billedfiler (f.eks. IMG_5139.JPG). Hvis sådanne billeder indeholder personer eller metadata, kan de vøre omfattet af GDPR. I dette projekt er der ikke behandlet eller delt billedfiler, og der er ikke indgået billeder med personoplysninger i prompts eller analyser. Vi har desuden sikret, at eventuelle billedreferencer ikke kan bruges til at identificere personer.
+
+4. Projekt- og uddannelsesoplysninger
+Der diskuteres konkrete projekter og uddannelsesforløb. I kombination med andre oplysninger kan dette i visse tilfølde gøre det muligt at identificere enkeltpersoner. Vi har gennemgået alle interaktioner og sikret, at ingen oplysninger om projekter eller uddannelsesforløb kan kobles til navngivne eller identificerbare personer.
+
+**Konklusion:**
+Vi har foretaget en grundig vurdering af alle potentielle faldgruber i forhold til GDPR og personfølsomme data. På baggrund af denne vurdering finder vi, at deling af prompts og data med en lokal LLM i dette projekt ikke indebører en risiko for brud på GDPR, så lénge ovenstående forhold overholdes og dokumenteres.

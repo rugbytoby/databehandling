@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580">
+<title>Gennemsnitlig udvikling i kvalitet over promptforløbet</title>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.small { font-size: 12px; }
+.label { font-size: 14px; font-weight: 600; }
+.title { font-size: 20px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #4b5563; }
+.axis { stroke: #9ca3af; stroke-width: 1; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.panel { fill: #f8fafc; stroke: #d1d5db; stroke-width: 1; }
+.legend { font-size: 12px; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f3f4f6" />
+<text class="title" x="40" y="38">Gennemsnitlig udvikling i kvalitet over promptforløbet</text>
+<text class="subtitle" x="40" y="60">Alle grupper er normaliseret til 0-100% af forløbet. Blå = promptkvalitet, rød = svarkvalitet.</text>
+<rect class="panel" x="100" y="90" width="900" height="350" rx="8" />
+<line class="grid" x1="100" y1="440.00" x2="1000" y2="440.00" />
+<text class="small" x="90" y="444.00" text-anchor="end">1</text>
+<line class="grid" x1="100" y1="352.50" x2="1000" y2="352.50" />
+<text class="small" x="90" y="356.50" text-anchor="end">2</text>
+<line class="grid" x1="100" y1="265.00" x2="1000" y2="265.00" />
+<text class="small" x="90" y="269.00" text-anchor="end">3</text>
+<line class="grid" x1="100" y1="177.50" x2="1000" y2="177.50" />
+<text class="small" x="90" y="181.50" text-anchor="end">4</text>
+<line class="grid" x1="100" y1="90.00" x2="1000" y2="90.00" />
+<text class="small" x="90" y="94.00" text-anchor="end">5</text>
+<line class="grid" x1="100.00" y1="90" x2="100.00" y2="440" />
+<text class="small" x="100.00" y="458" text-anchor="middle">0%</text>
+<line class="grid" x1="190.00" y1="90" x2="190.00" y2="440" />
+<text class="small" x="190.00" y="458" text-anchor="middle">10%</text>
+<line class="grid" x1="280.00" y1="90" x2="280.00" y2="440" />
+<text class="small" x="280.00" y="458" text-anchor="middle">20%</text>
+<line class="grid" x1="370.00" y1="90" x2="370.00" y2="440" />
+<text class="small" x="370.00" y="458" text-anchor="middle">30%</text>
+<line class="grid" x1="460.00" y1="90" x2="460.00" y2="440" />
+<text class="small" x="460.00" y="458" text-anchor="middle">40%</text>
+<line class="grid" x1="550.00" y1="90" x2="550.00" y2="440" />
+<text class="small" x="550.00" y="458" text-anchor="middle">50%</text>
+<line class="grid" x1="640.00" y1="90" x2="640.00" y2="440" />
+<text class="small" x="640.00" y="458" text-anchor="middle">60%</text>
+<line class="grid" x1="730.00" y1="90" x2="730.00" y2="440" />
+<text class="small" x="730.00" y="458" text-anchor="middle">70%</text>
+<line class="grid" x1="820.00" y1="90" x2="820.00" y2="440" />
+<text class="small" x="820.00" y="458" text-anchor="middle">80%</text>
+<line class="grid" x1="910.00" y1="90" x2="910.00" y2="440" />
+<text class="small" x="910.00" y="458" text-anchor="middle">90%</text>
+<line class="grid" x1="1000.00" y1="90" x2="1000.00" y2="440" />
+<text class="small" x="1000.00" y="458" text-anchor="middle">100%</text>
+<line class="axis" x1="100" y1="440" x2="1000" y2="440" />
+<line class="axis" x1="100" y1="90" x2="100" y2="440" />
+<line x1="100" y1="225.55" x2="1000" y2="225.55" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<line x1="100" y1="179.60" x2="1000" y2="179.60" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<path d="M 100.00 226.06 L 145.00 205.35 L 190.00 194.87 L 235.00 214.13 L 280.00 226.06 L 325.00 232.15 L 370.00 223.13 L 415.00 227.27 L 460.00 224.05 L 505.00 221.10 L 550.00 238.17 L 595.00 232.22 L 640.00 225.98 L 685.00 236.16 L 730.00 219.11 L 775.00 229.71 L 820.00 241.61 L 865.00 227.37 L 910.00 229.81 L 955.00 221.59 L 1000.00 240.65" fill="none" stroke="#2563eb" stroke-width="3" />
+<circle cx="100.00" cy="226.06" r="3.5" fill="#2563eb" />
+<circle cx="145.00" cy="205.35" r="3.5" fill="#2563eb" />
+<circle cx="190.00" cy="194.87" r="3.5" fill="#2563eb" />
+<circle cx="235.00" cy="214.13" r="3.5" fill="#2563eb" />
+<circle cx="280.00" cy="226.06" r="3.5" fill="#2563eb" />
+<circle cx="325.00" cy="232.15" r="3.5" fill="#2563eb" />
+<circle cx="370.00" cy="223.13" r="3.5" fill="#2563eb" />
+<circle cx="415.00" cy="227.27" r="3.5" fill="#2563eb" />
+<circle cx="460.00" cy="224.05" r="3.5" fill="#2563eb" />
+<circle cx="505.00" cy="221.10" r="3.5" fill="#2563eb" />
+<circle cx="550.00" cy="238.17" r="3.5" fill="#2563eb" />
+<circle cx="595.00" cy="232.22" r="3.5" fill="#2563eb" />
+<circle cx="640.00" cy="225.98" r="3.5" fill="#2563eb" />
+<circle cx="685.00" cy="236.16" r="3.5" fill="#2563eb" />
+<circle cx="730.00" cy="219.11" r="3.5" fill="#2563eb" />
+<circle cx="775.00" cy="229.71" r="3.5" fill="#2563eb" />
+<circle cx="820.00" cy="241.61" r="3.5" fill="#2563eb" />
+<circle cx="865.00" cy="227.37" r="3.5" fill="#2563eb" />
+<circle cx="910.00" cy="229.81" r="3.5" fill="#2563eb" />
+<circle cx="955.00" cy="221.59" r="3.5" fill="#2563eb" />
+<circle cx="1000.00" cy="240.65" r="3.5" fill="#2563eb" />
+<path d="M 100.00 221.25 L 145.00 199.78 L 190.00 188.69 L 235.00 180.91 L 280.00 177.00 L 325.00 184.28 L 370.00 175.71 L 415.00 182.20 L 460.00 180.45 L 505.00 205.00 L 550.00 190.92 L 595.00 166.09 L 640.00 173.12 L 685.00 165.80 L 730.00 155.87 L 775.00 160.47 L 820.00 160.38 L 865.00 158.44 L 910.00 171.13 L 955.00 172.31 L 1000.00 201.71" fill="none" stroke="#dc2626" stroke-width="3" />
+<circle cx="100.00" cy="221.25" r="3.5" fill="#dc2626" />
+<circle cx="145.00" cy="199.78" r="3.5" fill="#dc2626" />
+<circle cx="190.00" cy="188.69" r="3.5" fill="#dc2626" />
+<circle cx="235.00" cy="180.91" r="3.5" fill="#dc2626" />
+<circle cx="280.00" cy="177.00" r="3.5" fill="#dc2626" />
+<circle cx="325.00" cy="184.28" r="3.5" fill="#dc2626" />
+<circle cx="370.00" cy="175.71" r="3.5" fill="#dc2626" />
+<circle cx="415.00" cy="182.20" r="3.5" fill="#dc2626" />
+<circle cx="460.00" cy="180.45" r="3.5" fill="#dc2626" />
+<circle cx="505.00" cy="205.00" r="3.5" fill="#dc2626" />
+<circle cx="550.00" cy="190.92" r="3.5" fill="#dc2626" />
+<circle cx="595.00" cy="166.09" r="3.5" fill="#dc2626" />
+<circle cx="640.00" cy="173.12" r="3.5" fill="#dc2626" />
+<circle cx="685.00" cy="165.80" r="3.5" fill="#dc2626" />
+<circle cx="730.00" cy="155.87" r="3.5" fill="#dc2626" />
+<circle cx="775.00" cy="160.47" r="3.5" fill="#dc2626" />
+<circle cx="820.00" cy="160.38" r="3.5" fill="#dc2626" />
+<circle cx="865.00" cy="158.44" r="3.5" fill="#dc2626" />
+<circle cx="910.00" cy="171.13" r="3.5" fill="#dc2626" />
+<circle cx="955.00" cy="172.31" r="3.5" fill="#dc2626" />
+<circle cx="1000.00" cy="201.71" r="3.5" fill="#dc2626" />
+<line x1="130" y1="480" x2="154" y2="480" stroke="#2563eb" stroke-width="3" />
+<text class="legend" x="162" y="484" text-anchor="start">Prompt overall</text>
+<line x1="280" y1="480" x2="304" y2="480" stroke="#dc2626" stroke-width="3" />
+<text class="legend" x="312" y="484" text-anchor="start">Response overall</text>
+<line x1="130" y1="504" x2="154" y2="504" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<text class="legend" x="162" y="508" text-anchor="start">Prompt-gennemsnit</text>
+<line x1="420" y1="504" x2="444" y2="504" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<text class="legend" x="452" y="508" text-anchor="start">Svar-gennemsnit</text>
+<text class="small" x="860" y="480">Start: 3.45 / 3.50</text>
+<text class="small" x="860" y="498">Slut: 3.28 / 3.72</text>
+<text class="small" x="860" y="516">Gns.: 3.45 / 3.98</text>
+</svg>

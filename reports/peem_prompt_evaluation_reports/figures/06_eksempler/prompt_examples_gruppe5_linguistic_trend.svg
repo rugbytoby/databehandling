@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860">
+  <style>
+    text { font-family: "Segoe UI", "DejaVu Sans", Arial, sans-serif; fill: #1f2937; }
+    .title { font-size: 40px; font-weight: 700; }
+    .label { font-size: 28px; font-weight: 700; fill: #1d4ed8; }
+    .body { font-size: 25px; }
+    .note { font-size: 22px; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="1600" height="860" fill="#f3f4f6" />
+  <text class="title" x="56" y="72">Prompt-eksempler: Gruppe 5 (linguistic quality)</text>
+
+  <rect x="56" y="112" width="1488" height="292" rx="18" fill="#ffffff" stroke="#d1d5db" stroke-width="2" />
+  <text class="label" x="84" y="156">Tidlig prompt (interaktion 1)</text>
+  <text class="body" x="84" y="206">"... kan du lave det til en klikbar interaktiv hjemmeside? screenshot nr. 2 er når man</text>
+  <text class="body" x="84" y="242">har trykket oppe på person-ikonet, og man så har trykket på order history i drop downen."</text>
+  <text class="note" x="84" y="304">Længere formulering med flere led og detaljer om flow og navigation.</text>
+
+  <rect x="56" y="438" width="1488" height="252" rx="18" fill="#ffffff" stroke="#d1d5db" stroke-width="2" />
+  <text class="label" x="84" y="482">Sen prompt (interaktion 22)</text>
+  <text class="body" x="84" y="532">"men jeg kan ikke gemme chatten når den er åben? hjælp med det"</text>
+  <text class="note" x="84" y="584">Kort og direkte fejlbeskrivelse: høj funktionel tydelighed i en lokal arbejdskontekst.</text>
+
+  <text class="note" x="56" y="790">Bemærk: Æ, Ø og Å er bevaret i SVG (UTF-8).</text>
+</svg>

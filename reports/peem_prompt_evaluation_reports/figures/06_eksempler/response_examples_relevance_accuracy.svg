@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <style>
+    text { font-family: "Segoe UI", "DejaVu Sans", Arial, sans-serif; fill: #1f2937; }
+    .title { font-size: 36px; font-weight: 700; }
+    .label { font-size: 26px; font-weight: 700; fill: #1d4ed8; }
+    .body { font-size: 22px; }
+    .note { font-size: 21px; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="1600" height="900" fill="#f3f4f6"/>
+  <text class="title" x="56" y="70">Figur i. Hvad betyder høj relevance men lavere accuracy i praksis?</text>
+
+  <rect x="56" y="112" width="1488" height="332" rx="18" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text class="label" x="84" y="154">Eksempel 1: Relevans høj, verificerbarhed lavere (Gruppe 2)</text>
+  <text class="body" x="84" y="198">Prompt: "Prøv lige at få det til at matche brand og design af følgende side: https://www.aau.dk/"</text>
+  <text class="body" x="84" y="234">Respons: "Jeg har nu opdateret designet ... farvepalette, typografi, header, footer ..."</text>
+  <text class="note" x="84" y="282">Læsehjælp: Svaret er meget relevant, fordi det adresserer opgaven direkte.</text>
+  <text class="note" x="84" y="312">Men accuracy bliver mere usikker, fordi de påståede UI-ændringer ikke kan efterprøves fuldt i loggen.</text>
+
+  <rect x="56" y="476" width="1488" height="332" rx="18" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text class="label" x="84" y="518">Eksempel 2: Relevans og klarhed høj (Gruppe 6)</text>
+  <text class="body" x="84" y="562">Prompt: "gør søgefunktionen mere intuitiv"</text>
+  <text class="body" x="84" y="598">Respons: "Instant dropdown, seneste søgninger, thumbnails, smart navigation, AI fallback ..."</text>
+  <text class="note" x="84" y="646">Læsehjælp: Svaret er både relevant og klart, fordi ændringerne er konkrete og lette at forstå.</text>
+  <text class="note" x="84" y="676">Pointen er, at et svar kan fungere operationelt godt, selv når fuld correctness stadig er svær at dokumentere.</text>
+</svg>

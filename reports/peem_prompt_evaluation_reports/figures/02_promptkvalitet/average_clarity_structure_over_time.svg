@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<title>Gennemsnitlig udvikling i clarity and structure</title>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.small { font-size: 12px; }
+.label { font-size: 14px; font-weight: 600; }
+.title { font-size: 20px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #4b5563; }
+.axis { stroke: #9ca3af; stroke-width: 1; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.panel { fill: #f8fafc; stroke: #d1d5db; stroke-width: 1; }
+.legend { font-size: 12px; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f3f4f6" />
+<text class="title" x="40" y="38">Gennemsnitlig udvikling i clarity and structure</text>
+<text class="subtitle" x="40" y="60">Alle grupper er normaliseret til 0-100% af promptforløbet. Figuren viser gennemsnitlig promptscore for clarity and structure.</text>
+<rect class="panel" x="90" y="90" width="840" height="330" rx="8" />
+<line class="grid" x1="90" y1="420.00" x2="930" y2="420.00" />
+<text class="small" x="80" y="424.00" text-anchor="end">1</text>
+<line class="grid" x1="90" y1="337.50" x2="930" y2="337.50" />
+<text class="small" x="80" y="341.50" text-anchor="end">2</text>
+<line class="grid" x1="90" y1="255.00" x2="930" y2="255.00" />
+<text class="small" x="80" y="259.00" text-anchor="end">3</text>
+<line class="grid" x1="90" y1="172.50" x2="930" y2="172.50" />
+<text class="small" x="80" y="176.50" text-anchor="end">4</text>
+<line class="grid" x1="90" y1="90.00" x2="930" y2="90.00" />
+<text class="small" x="80" y="94.00" text-anchor="end">5</text>
+<line class="grid" x1="90.00" y1="90" x2="90.00" y2="420" />
+<text class="small" x="90.00" y="438" text-anchor="middle">0%</text>
+<line class="grid" x1="174.00" y1="90" x2="174.00" y2="420" />
+<text class="small" x="174.00" y="438" text-anchor="middle">10%</text>
+<line class="grid" x1="258.00" y1="90" x2="258.00" y2="420" />
+<text class="small" x="258.00" y="438" text-anchor="middle">20%</text>
+<line class="grid" x1="342.00" y1="90" x2="342.00" y2="420" />
+<text class="small" x="342.00" y="438" text-anchor="middle">30%</text>
+<line class="grid" x1="426.00" y1="90" x2="426.00" y2="420" />
+<text class="small" x="426.00" y="438" text-anchor="middle">40%</text>
+<line class="grid" x1="510.00" y1="90" x2="510.00" y2="420" />
+<text class="small" x="510.00" y="438" text-anchor="middle">50%</text>
+<line class="grid" x1="594.00" y1="90" x2="594.00" y2="420" />
+<text class="small" x="594.00" y="438" text-anchor="middle">60%</text>
+<line class="grid" x1="678.00" y1="90" x2="678.00" y2="420" />
+<text class="small" x="678.00" y="438" text-anchor="middle">70%</text>
+<line class="grid" x1="762.00" y1="90" x2="762.00" y2="420" />
+<text class="small" x="762.00" y="438" text-anchor="middle">80%</text>
+<line class="grid" x1="846.00" y1="90" x2="846.00" y2="420" />
+<text class="small" x="846.00" y="438" text-anchor="middle">90%</text>
+<line class="grid" x1="930.00" y1="90" x2="930.00" y2="420" />
+<text class="small" x="930.00" y="438" text-anchor="middle">100%</text>
+<line class="axis" x1="90" y1="420" x2="930" y2="420" />
+<line class="axis" x1="90" y1="90" x2="90" y2="420" />
+<line x1="90" y1="203.47" x2="930" y2="203.47" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<path d="M 90.00 200.00 L 132.00 186.25 L 174.00 172.50 L 216.00 179.38 L 258.00 186.25 L 300.00 220.62 L 342.00 228.88 L 384.00 206.88 L 426.00 200.00 L 468.00 186.25 L 510.00 213.75 L 552.00 202.75 L 594.00 202.75 L 636.00 206.19 L 678.00 205.50 L 720.00 200.00 L 762.00 208.25 L 804.00 197.25 L 846.00 211.00 L 888.00 217.19 L 930.00 241.25" fill="none" stroke="#2563eb" stroke-width="3" />
+<circle cx="90.00" cy="200.00" r="3.5" fill="#2563eb" />
+<circle cx="132.00" cy="186.25" r="3.5" fill="#2563eb" />
+<circle cx="174.00" cy="172.50" r="3.5" fill="#2563eb" />
+<circle cx="216.00" cy="179.38" r="3.5" fill="#2563eb" />
+<circle cx="258.00" cy="186.25" r="3.5" fill="#2563eb" />
+<circle cx="300.00" cy="220.62" r="3.5" fill="#2563eb" />
+<circle cx="342.00" cy="228.88" r="3.5" fill="#2563eb" />
+<circle cx="384.00" cy="206.88" r="3.5" fill="#2563eb" />
+<circle cx="426.00" cy="200.00" r="3.5" fill="#2563eb" />
+<circle cx="468.00" cy="186.25" r="3.5" fill="#2563eb" />
+<circle cx="510.00" cy="213.75" r="3.5" fill="#2563eb" />
+<circle cx="552.00" cy="202.75" r="3.5" fill="#2563eb" />
+<circle cx="594.00" cy="202.75" r="3.5" fill="#2563eb" />
+<circle cx="636.00" cy="206.19" r="3.5" fill="#2563eb" />
+<circle cx="678.00" cy="205.50" r="3.5" fill="#2563eb" />
+<circle cx="720.00" cy="200.00" r="3.5" fill="#2563eb" />
+<circle cx="762.00" cy="208.25" r="3.5" fill="#2563eb" />
+<circle cx="804.00" cy="197.25" r="3.5" fill="#2563eb" />
+<circle cx="846.00" cy="211.00" r="3.5" fill="#2563eb" />
+<circle cx="888.00" cy="217.19" r="3.5" fill="#2563eb" />
+<circle cx="930.00" cy="241.25" r="3.5" fill="#2563eb" />
+<line x1="120" y1="455" x2="144" y2="455" stroke="#2563eb" stroke-width="3" />
+<text class="legend" x="152" y="459" text-anchor="start">Clarity and structure</text>
+<line x1="330" y1="455" x2="354" y2="455" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5" opacity="0.75" />
+<text class="legend" x="362" y="459" text-anchor="start">Gennemsnit</text>
+<text class="small" x="730" y="455">Start: 3.67</text>
+<text class="small" x="730" y="473">Slut: 3.17</text>
+<text class="small" x="730" y="491">Gns.: 3.62</text>
+</svg>

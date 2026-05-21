@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="374" viewBox="0 0 1136 374">
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #111827; }
+.head { font-size: 16px; font-weight: 500; }
+.cell { font-size: 16px; }
+.small { font-size: 15px; }
+line, rect { stroke: #000000; stroke-width: 1.2; }
+</style>
+<rect x="0" y="0" width="1136" height="374" fill="#ffffff" stroke="none" />
+<g id="table">
+<rect x="1" y="1" width="1134" height="372" fill="#ffffff" />
+<line x1="142" y1="1" x2="142" y2="373" />
+<line x1="284" y1="1" x2="284" y2="373" />
+<line x1="426" y1="1" x2="426" y2="373" />
+<line x1="568" y1="1" x2="568" y2="373" />
+<line x1="710" y1="1" x2="710" y2="373" />
+<line x1="852" y1="1" x2="852" y2="373" />
+<line x1="994" y1="1" x2="994" y2="373" />
+<line x1="1" y1="70" x2="1135" y2="70" />
+<line x1="1" y1="171" x2="1135" y2="171" />
+<line x1="1" y1="272" x2="1135" y2="272" />
+
+<text class="head" x="71" y="40" text-anchor="middle">Sektion</text>
+<text class="head" x="213" y="40" text-anchor="middle">Gruppe 1</text>
+<text class="head" x="355" y="40" text-anchor="middle">Gruppe 2</text>
+<text class="head" x="497" y="40" text-anchor="middle">Gruppe 3</text>
+<text class="head" x="639" y="40" text-anchor="middle">Gruppe 4</text>
+<text class="head" x="781" y="40" text-anchor="middle">Gruppe 5</text>
+<text class="head" x="923" y="40" text-anchor="middle">Gruppe 6</text>
+<text class="head" x="1065" y="40" text-anchor="middle">Gennemsnit</text>
+
+<text class="cell" x="71" y="127" text-anchor="middle">Første 3 prompts</text>
+<text class="cell" x="213" y="118" text-anchor="middle">146,3 tegn</text>
+<text class="small" x="213" y="143" text-anchor="middle">(0,0%)</text>
+<text class="cell" x="355" y="118" text-anchor="middle">196,7 tegn</text>
+<text class="small" x="355" y="143" text-anchor="middle">(0,0%)</text>
+<text class="cell" x="497" y="118" text-anchor="middle">367,0 tegn</text>
+<text class="small" x="497" y="143" text-anchor="middle">(0,0%)</text>
+<text class="cell" x="639" y="118" text-anchor="middle">1014,3 tegn</text>
+<text class="small" x="639" y="143" text-anchor="middle">(0,0%)</text>
+<text class="cell" x="781" y="118" text-anchor="middle">293,7 tegn</text>
+<text class="small" x="781" y="143" text-anchor="middle">(0,0%)</text>
+<text class="cell" x="923" y="118" text-anchor="middle">540,3 tegn</text>
+<text class="small" x="923" y="143" text-anchor="middle">(0,0%)</text>
+<text class="cell" x="1065" y="118" text-anchor="middle">426,4 tegn</text>
+<text class="small" x="1065" y="143" text-anchor="middle">(0,0%)</text>
+
+<text class="cell" x="71" y="228" text-anchor="middle">Sidste 3 prompts</text>
+<text class="cell" x="213" y="219" text-anchor="middle">301,7 tegn</text>
+<text class="small" x="213" y="244" text-anchor="middle">(+106,2%)</text>
+<text class="cell" x="355" y="219" text-anchor="middle">99,7 tegn</text>
+<text class="small" x="355" y="244" text-anchor="middle">(-49,3%)</text>
+<text class="cell" x="497" y="219" text-anchor="middle">222,7 tegn</text>
+<text class="small" x="497" y="244" text-anchor="middle">(-39,3%)</text>
+<text class="cell" x="639" y="219" text-anchor="middle">206,7 tegn</text>
+<text class="small" x="639" y="244" text-anchor="middle">(-79,6%)</text>
+<text class="cell" x="781" y="219" text-anchor="middle">67,7 tegn</text>
+<text class="small" x="781" y="244" text-anchor="middle">(-77,0%)</text>
+<text class="cell" x="923" y="219" text-anchor="middle">36,7 tegn</text>
+<text class="small" x="923" y="244" text-anchor="middle">(-93,2%)</text>
+<text class="cell" x="1065" y="219" text-anchor="middle">155,9 tegn</text>
+<text class="small" x="1065" y="244" text-anchor="middle">(-63,4%)</text>
+
+<text class="cell" x="71" y="329" text-anchor="middle">% ændring</text>
+<text class="cell" x="213" y="329" text-anchor="middle">+106,2%</text>
+<text class="cell" x="355" y="329" text-anchor="middle">-49,3%</text>
+<text class="cell" x="497" y="329" text-anchor="middle">-39,3%</text>
+<text class="cell" x="639" y="329" text-anchor="middle">-79,6%</text>
+<text class="cell" x="781" y="329" text-anchor="middle">-77,0%</text>
+<text class="cell" x="923" y="329" text-anchor="middle">-93,2%</text>
+<text class="cell" x="1065" y="329" text-anchor="middle">-63,4%</text>
+</g>
+</svg>

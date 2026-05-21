@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540">
+<title>Kontekstafhængige prompts pr. gruppe</title>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.title { font-size: 22px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #4b5563; }
+.label { font-size: 13px; }
+.small { font-size: 12px; fill: #4b5563; }
+.axis { stroke: #9ca3af; stroke-width: 1; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.panel { fill: #f8fafc; stroke: #d1d5db; stroke-width: 1; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f3f4f6" />
+<text class="title" x="40" y="40">Kontekstafhængige prompts pr. gruppe</text>
+<text class="subtitle" x="40" y="62">En prompt tæller med, hvis den bruger vedhæftede filer, valgte UI-elementer eller tydeligt deiktiske henvisninger.</text>
+<rect class="panel" x="90" y="100" width="820" height="320" rx="8" />
+<line class="grid" x1="90" y1="420.00" x2="910" y2="420.00" />
+<text class="small" x="78" y="424.00" text-anchor="end">0</text>
+<line class="grid" x1="90" y1="368.39" x2="910" y2="368.39" />
+<text class="small" x="78" y="372.39" text-anchor="end">5</text>
+<line class="grid" x1="90" y1="316.77" x2="910" y2="316.77" />
+<text class="small" x="78" y="320.77" text-anchor="end">10</text>
+<line class="grid" x1="90" y1="265.16" x2="910" y2="265.16" />
+<text class="small" x="78" y="269.16" text-anchor="end">15</text>
+<line class="grid" x1="90" y1="213.55" x2="910" y2="213.55" />
+<text class="small" x="78" y="217.55" text-anchor="end">20</text>
+<line class="grid" x1="90" y1="161.94" x2="910" y2="161.94" />
+<text class="small" x="78" y="165.94" text-anchor="end">25</text>
+<line class="grid" x1="90" y1="110.32" x2="910" y2="110.32" />
+<text class="small" x="78" y="114.32" text-anchor="end">30</text>
+<rect x="125.00" y="130.97" width="90" height="289.03" fill="#2563eb" />
+<text class="label" x="170" y="118.97" text-anchor="middle">28 / 33</text>
+<text class="small" x="170" y="102.97" text-anchor="middle">84.8 %</text>
+<text class="small" x="170" y="448" text-anchor="middle">Gruppe 1</text>
+<rect x="250.00" y="378.71" width="90" height="41.29" fill="#2563eb" />
+<text class="label" x="295" y="366.71" text-anchor="middle">4 / 6</text>
+<text class="small" x="295" y="350.71" text-anchor="middle">66.7 %</text>
+<text class="small" x="295" y="448" text-anchor="middle">Gruppe 4</text>
+<rect x="375.00" y="347.74" width="90" height="72.26" fill="#2563eb" />
+<text class="label" x="420" y="335.74" text-anchor="middle">7 / 23</text>
+<text class="small" x="420" y="319.74" text-anchor="middle">30.4 %</text>
+<text class="small" x="420" y="448" text-anchor="middle">Gruppe 5</text>
+<rect x="500.00" y="378.71" width="90" height="41.29" fill="#93c5fd" />
+<text class="label" x="545" y="366.71" text-anchor="middle">4 / 11</text>
+<text class="small" x="545" y="350.71" text-anchor="middle">36.4 %</text>
+<text class="small" x="545" y="448" text-anchor="middle">Gruppe 2</text>
+<rect x="625.00" y="409.68" width="90" height="10.32" fill="#93c5fd" />
+<text class="label" x="670" y="397.68" text-anchor="middle">1 / 16</text>
+<text class="small" x="670" y="381.68" text-anchor="middle">6.2 %</text>
+<text class="small" x="670" y="448" text-anchor="middle">Gruppe 6</text>
+<rect x="750.00" y="420.00" width="90" height="0.00" fill="#d1d5db" />
+<text class="label" x="795" y="408.00" text-anchor="middle">0 / 14</text>
+<text class="small" x="795" y="392.00" text-anchor="middle">0.0 %</text>
+<text class="small" x="795" y="448" text-anchor="middle">Gruppe 3</text>
+</svg>

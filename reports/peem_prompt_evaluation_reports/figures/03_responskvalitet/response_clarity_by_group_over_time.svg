@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+<style>
+text { font-family: "Segoe UI", "DejaVu Sans", Arial, sans-serif; fill: #1f2937; }
+.title { font-size: 34px; font-weight: 700; }
+.subtitle { font-size: 20px; fill: #374151; }
+.axis { stroke: #9ca3af; stroke-width: 2; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.tick { font-size: 16px; fill: #4b5563; }
+.panel { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1; }
+.legend { font-size: 16px; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f9fafb"/>
+<text class="title" x="60" y="60">Figur. Udvikling i Clarity over tid pr. gruppe</text>
+<text class="subtitle" x="60" y="92">Kurverne er normaliseret til 0-100% af gruppens forløb (n = 104 komplette prompt-respons-par).</text>
+<rect class="panel" x="120.00" y="140.00" width="1120.00" height="500.00" rx="8"/>
+<line class="grid" x1="120.00" y1="640.00" x2="1240.00" y2="640.00"/>
+<text class="tick" x="112.00" y="644.00" text-anchor="end">1</text>
+<line class="grid" x1="120.00" y1="515.00" x2="1240.00" y2="515.00"/>
+<text class="tick" x="112.00" y="519.00" text-anchor="end">2</text>
+<line class="grid" x1="120.00" y1="390.00" x2="1240.00" y2="390.00"/>
+<text class="tick" x="112.00" y="394.00" text-anchor="end">3</text>
+<line class="grid" x1="120.00" y1="265.00" x2="1240.00" y2="265.00"/>
+<text class="tick" x="112.00" y="269.00" text-anchor="end">4</text>
+<line class="grid" x1="120.00" y1="140.00" x2="1240.00" y2="140.00"/>
+<text class="tick" x="112.00" y="144.00" text-anchor="end">5</text>
+<line class="grid" x1="120.00" y1="140.00" x2="120.00" y2="640.00"/>
+<line class="grid" x1="680.00" y1="140.00" x2="680.00" y2="640.00"/>
+<line class="grid" x1="1240.00" y1="140.00" x2="1240.00" y2="640.00"/>
+<line class="axis" x1="120.00" y1="640.00" x2="1240.00" y2="640.00"/>
+<line class="axis" x1="120.00" y1="140.00" x2="120.00" y2="640.00"/>
+<text class="tick" x="120.00" y="662.00" text-anchor="middle">0%</text>
+<text class="tick" x="680.00" y="662.00" text-anchor="middle">50%</text>
+<text class="tick" x="1240.00" y="662.00" text-anchor="middle">100%</text>
+<path d="M 120.00 265.00 L 176.00 221.25 L 232.00 177.50 L 288.00 146.25 L 344.00 190.00 L 400.00 265.00 L 456.00 152.50 L 512.00 265.00 L 568.00 265.00 L 624.00 265.00 L 680.00 202.50 L 736.00 158.75 L 792.00 165.00 L 848.00 265.00 L 904.00 152.50 L 960.00 265.00 L 1016.00 265.00 L 1072.00 146.25 L 1128.00 265.00 L 1184.00 265.00 L 1240.00 640.00" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M 120.00 265.00 L 176.00 265.00 L 232.00 265.00 L 288.00 265.00 L 344.00 265.00 L 400.00 265.00 L 456.00 265.00 L 512.00 265.00 L 568.00 265.00 L 624.00 265.00 L 680.00 265.00 L 736.00 265.00 L 792.00 265.00 L 848.00 265.00 L 904.00 265.00 L 960.00 202.50 L 1016.00 140.00 L 1072.00 202.50 L 1128.00 265.00 L 1184.00 202.50 L 1240.00 140.00" fill="none" stroke="#059669" stroke-width="3"/>
+<path d="M 120.00 265.00 L 176.00 265.00 L 232.00 265.00 L 288.00 265.00 L 344.00 190.00 L 400.00 171.25 L 456.00 252.50 L 512.00 265.00 L 568.00 265.00 L 624.00 265.00 L 680.00 265.00 L 736.00 265.00 L 792.00 265.00 L 848.00 265.00 L 904.00 265.00 L 960.00 265.00 L 1016.00 265.00 L 1072.00 265.00 L 1128.00 265.00 L 1184.00 265.00 L 1240.00 265.00" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M 120.00 265.00 L 176.00 265.00 L 232.00 265.00 L 288.00 265.00 L 344.00 265.00 L 400.00 265.00 L 456.00 265.00 L 512.00 265.00 L 568.00 265.00 L 624.00 265.00 L 680.00 265.00 L 736.00 265.00 L 792.00 265.00 L 848.00 233.75 L 904.00 202.50 L 960.00 171.25 L 1016.00 140.00 L 1072.00 171.25 L 1128.00 202.50 L 1184.00 233.75 L 1240.00 265.00" fill="none" stroke="#d97706" stroke-width="3"/>
+<path d="M 120.00 265.00 L 176.00 265.00 L 232.00 265.00 L 288.00 265.00 L 344.00 265.00 L 400.00 265.00 L 456.00 190.00 L 512.00 227.50 L 568.00 265.00 L 624.00 265.00 L 680.00 265.00 L 736.00 265.00 L 792.00 265.00 L 848.00 265.00 L 904.00 265.00 L 960.00 202.50 L 1016.00 215.00 L 1072.00 265.00 L 1128.00 265.00 L 1184.00 265.00 L 1240.00 265.00" fill="none" stroke="#dc2626" stroke-width="3"/>
+<path d="M 120.00 640.00 L 176.00 358.75 L 232.00 265.00 L 288.00 265.00 L 344.00 265.00 L 400.00 265.00 L 456.00 265.00 L 512.00 265.00 L 568.00 265.00 L 624.00 265.00 L 680.00 202.50 L 736.00 171.25 L 792.00 265.00 L 848.00 171.25 L 904.00 202.50 L 960.00 265.00 L 1016.00 265.00 L 1072.00 265.00 L 1128.00 265.00 L 1184.00 265.00 L 1240.00 265.00" fill="none" stroke="#0f766e" stroke-width="3"/>
+<line x1="150" y1="705" x2="184" y2="705" stroke="#1d4ed8" stroke-width="4"/>
+<text class="legend" x="194" y="711">Gruppe 1</text>
+<line x1="350" y1="705" x2="384" y2="705" stroke="#059669" stroke-width="4"/>
+<text class="legend" x="394" y="711">Gruppe 2</text>
+<line x1="550" y1="705" x2="584" y2="705" stroke="#7c3aed" stroke-width="4"/>
+<text class="legend" x="594" y="711">Gruppe 3</text>
+<line x1="750" y1="705" x2="784" y2="705" stroke="#d97706" stroke-width="4"/>
+<text class="legend" x="794" y="711">Gruppe 4</text>
+<line x1="950" y1="705" x2="984" y2="705" stroke="#dc2626" stroke-width="4"/>
+<text class="legend" x="994" y="711">Gruppe 5</text>
+<line x1="1150" y1="705" x2="1184" y2="705" stroke="#0f766e" stroke-width="4"/>
+<text class="legend" x="1194" y="711">Gruppe 6</text>
+</svg>

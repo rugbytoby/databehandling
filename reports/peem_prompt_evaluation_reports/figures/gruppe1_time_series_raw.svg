@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<title>Gruppe1: Prompt overall og Response overall over tid</title>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.small { font-size: 12px; }
+.label { font-size: 14px; font-weight: 600; }
+.title { font-size: 20px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #4b5563; }
+.axis { stroke: #9ca3af; stroke-width: 1; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.panel { fill: #f8fafc; stroke: #d1d5db; stroke-width: 1; }
+.legend { font-size: 12px; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f3f4f6" />
+<text class="title" x="40" y="36">Gruppe1: Udvikling i kvalitet over forløbet</text>
+<text class="subtitle" x="40" y="58">Kronologisk udvikling i PEEM-scorer. Blå = promptkvalitet, rød = svarkvalitet.</text>
+<rect class="panel" x="80" y="80" width="790" height="260" rx="8" />
+<line class="grid" x1="80" y1="340.00" x2="870" y2="340.00" />
+<text class="small" x="70" y="344.00" text-anchor="end">1</text>
+<line class="grid" x1="80" y1="275.00" x2="870" y2="275.00" />
+<text class="small" x="70" y="279.00" text-anchor="end">2</text>
+<line class="grid" x1="80" y1="210.00" x2="870" y2="210.00" />
+<text class="small" x="70" y="214.00" text-anchor="end">3</text>
+<line class="grid" x1="80" y1="145.00" x2="870" y2="145.00" />
+<text class="small" x="70" y="149.00" text-anchor="end">4</text>
+<line class="grid" x1="80" y1="80.00" x2="870" y2="80.00" />
+<text class="small" x="70" y="84.00" text-anchor="end">5</text>
+<line class="grid" x1="80.00" y1="80" x2="80.00" y2="340" />
+<text class="small" x="80.00" y="358" text-anchor="middle">1</text>
+<line class="grid" x1="103.94" y1="80" x2="103.94" y2="340" />
+<text class="small" x="103.94" y="358" text-anchor="middle">2</text>
+<line class="grid" x1="127.88" y1="80" x2="127.88" y2="340" />
+<text class="small" x="127.88" y="358" text-anchor="middle">3</text>
+<line class="grid" x1="151.82" y1="80" x2="151.82" y2="340" />
+<text class="small" x="151.82" y="358" text-anchor="middle">4</text>
+<line class="grid" x1="175.76" y1="80" x2="175.76" y2="340" />
+<text class="small" x="175.76" y="358" text-anchor="middle">5</text>
+<line class="grid" x1="199.70" y1="80" x2="199.70" y2="340" />
+<text class="small" x="199.70" y="358" text-anchor="middle">6</text>
+<line class="grid" x1="223.64" y1="80" x2="223.64" y2="340" />
+<text class="small" x="223.64" y="358" text-anchor="middle">7</text>
+<line class="grid" x1="247.58" y1="80" x2="247.58" y2="340" />
+<text class="small" x="247.58" y="358" text-anchor="middle">8</text>
+<line class="grid" x1="271.52" y1="80" x2="271.52" y2="340" />
+<text class="small" x="271.52" y="358" text-anchor="middle">9</text>
+<line class="grid" x1="295.45" y1="80" x2="295.45" y2="340" />
+<text class="small" x="295.45" y="358" text-anchor="middle">10</text>
+<line class="grid" x1="319.39" y1="80" x2="319.39" y2="340" />
+<text class="small" x="319.39" y="358" text-anchor="middle">11</text>
+<line class="grid" x1="343.33" y1="80" x2="343.33" y2="340" />
+<text class="small" x="343.33" y="358" text-anchor="middle">12</text>
+<line class="grid" x1="367.27" y1="80" x2="367.27" y2="340" />
+<text class="small" x="367.27" y="358" text-anchor="middle">13</text>
+<line class="grid" x1="391.21" y1="80" x2="391.21" y2="340" />
+<text class="small" x="391.21" y="358" text-anchor="middle">14</text>
+<line class="grid" x1="415.15" y1="80" x2="415.15" y2="340" />
+<text class="small" x="415.15" y="358" text-anchor="middle">15</text>
+<line class="grid" x1="439.09" y1="80" x2="439.09" y2="340" />
+<text class="small" x="439.09" y="358" text-anchor="middle">16</text>
+<line class="grid" x1="463.03" y1="80" x2="463.03" y2="340" />
+<text class="small" x="463.03" y="358" text-anchor="middle">17</text>
+<line class="grid" x1="486.97" y1="80" x2="486.97" y2="340" />
+<text class="small" x="486.97" y="358" text-anchor="middle">18</text>
+<line class="grid" x1="510.91" y1="80" x2="510.91" y2="340" />
+<text class="small" x="510.91" y="358" text-anchor="middle">19</text>
+<line class="grid" x1="534.85" y1="80" x2="534.85" y2="340" />
+<text class="small" x="534.85" y="358" text-anchor="middle">20</text>
+<line class="grid" x1="558.79" y1="80" x2="558.79" y2="340" />
+<text class="small" x="558.79" y="358" text-anchor="middle">21</text>
+<line class="grid" x1="582.73" y1="80" x2="582.73" y2="340" />
+<text class="small" x="582.73" y="358" text-anchor="middle">22</text>
+<line class="grid" x1="606.67" y1="80" x2="606.67" y2="340" />
+<text class="small" x="606.67" y="358" text-anchor="middle">23</text>
+<line class="grid" x1="630.61" y1="80" x2="630.61" y2="340" />
+<text class="small" x="630.61" y="358" text-anchor="middle">24</text>
+<line class="grid" x1="654.55" y1="80" x2="654.55" y2="340" />
+<text class="small" x="654.55" y="358" text-anchor="middle">25</text>
+<line class="grid" x1="678.48" y1="80" x2="678.48" y2="340" />
+<text class="small" x="678.48" y="358" text-anchor="middle">26</text>
+<line class="grid" x1="702.42" y1="80" x2="702.42" y2="340" />
+<text class="small" x="702.42" y="358" text-anchor="middle">27</text>
+<line class="grid" x1="726.36" y1="80" x2="726.36" y2="340" />
+<text class="small" x="726.36" y="358" text-anchor="middle">28</text>
+<line class="grid" x1="750.30" y1="80" x2="750.30" y2="340" />
+<text class="small" x="750.30" y="358" text-anchor="middle">29</text>
+<line class="grid" x1="774.24" y1="80" x2="774.24" y2="340" />
+<text class="small" x="774.24" y="358" text-anchor="middle">30</text>
+<line class="grid" x1="798.18" y1="80" x2="798.18" y2="340" />
+<text class="small" x="798.18" y="358" text-anchor="middle">31</text>
+<line class="grid" x1="822.12" y1="80" x2="822.12" y2="340" />
+<text class="small" x="822.12" y="358" text-anchor="middle">32</text>
+<line class="grid" x1="846.06" y1="80" x2="846.06" y2="340" />
+<text class="small" x="846.06" y="358" text-anchor="middle">33</text>
+<line class="grid" x1="870.00" y1="80" x2="870.00" y2="340" />
+<text class="small" x="870.00" y="358" text-anchor="middle">34</text>
+<line class="axis" x1="80" y1="340" x2="870" y2="340" />
+<line class="axis" x1="80" y1="80" x2="80" y2="340" />
+<path d="M 80.00 210.00 L 103.94 145.00 L 127.88 145.00 L 151.82 145.00 L 175.76 210.00 L 199.70 166.45 L 223.64 210.00 L 247.58 166.45 L 271.52 210.00 L 295.45 231.45 L 319.39 166.45 L 343.33 210.00 L 367.27 188.55 L 391.21 145.00 L 415.15 188.55 L 439.09 166.45 L 463.03 145.00 L 486.97 210.00 L 510.91 166.45 L 534.85 210.00 L 558.79 166.45 L 582.73 210.00 L 606.67 231.45 L 630.61 166.45 L 654.55 210.00 L 678.48 188.55 L 702.42 253.55 L 726.36 188.55 L 750.30 166.45 L 774.24 188.55 L 798.18 166.45 L 822.12 123.55 L 846.06 145.00 L 870.00 188.55" fill="none" stroke="#2563eb" stroke-width="3" />
+<circle cx="80.00" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="103.94" cy="145.00" r="3.5" fill="#2563eb" />
+<circle cx="127.88" cy="145.00" r="3.5" fill="#2563eb" />
+<circle cx="151.82" cy="145.00" r="3.5" fill="#2563eb" />
+<circle cx="175.76" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="199.70" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="223.64" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="247.58" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="271.52" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="295.45" cy="231.45" r="3.5" fill="#2563eb" />
+<circle cx="319.39" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="343.33" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="367.27" cy="188.55" r="3.5" fill="#2563eb" />
+<circle cx="391.21" cy="145.00" r="3.5" fill="#2563eb" />
+<circle cx="415.15" cy="188.55" r="3.5" fill="#2563eb" />
+<circle cx="439.09" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="463.03" cy="145.00" r="3.5" fill="#2563eb" />
+<circle cx="486.97" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="510.91" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="534.85" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="558.79" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="582.73" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="606.67" cy="231.45" r="3.5" fill="#2563eb" />
+<circle cx="630.61" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="654.55" cy="210.00" r="3.5" fill="#2563eb" />
+<circle cx="678.48" cy="188.55" r="3.5" fill="#2563eb" />
+<circle cx="702.42" cy="253.55" r="3.5" fill="#2563eb" />
+<circle cx="726.36" cy="188.55" r="3.5" fill="#2563eb" />
+<circle cx="750.30" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="774.24" cy="188.55" r="3.5" fill="#2563eb" />
+<circle cx="798.18" cy="166.45" r="3.5" fill="#2563eb" />
+<circle cx="822.12" cy="123.55" r="3.5" fill="#2563eb" />
+<circle cx="846.06" cy="145.00" r="3.5" fill="#2563eb" />
+<circle cx="870.00" cy="188.55" r="3.5" fill="#2563eb" />
+<path d="M 80.00 166.45 L 103.94 145.00 L 127.88 156.05 L 151.82 133.95 L 175.76 156.05 L 199.70 91.05 L 223.64 123.55 L 247.58 112.50 L 271.52 156.05 L 295.45 145.00 L 319.39 123.55 L 343.33 156.05 L 367.27 156.05 L 391.21 156.05 L 415.15 156.05 L 439.09 221.05 L 463.03 133.95 L 486.97 156.05 L 510.91 91.05 L 534.85 123.55 L 558.79 112.50 L 582.73 156.05 L 606.67 145.00 L 630.61 123.55 L 654.55 156.05 L 678.48 156.05 L 702.42 188.55 L 726.36 156.05 L 750.30 123.55 L 774.24 145.00 L 798.18 156.05 L 822.12 166.45 L 846.06 156.05 L 870.00 318.55" fill="none" stroke="#dc2626" stroke-width="3" />
+<circle cx="80.00" cy="166.45" r="3.5" fill="#dc2626" />
+<circle cx="103.94" cy="145.00" r="3.5" fill="#dc2626" />
+<circle cx="127.88" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="151.82" cy="133.95" r="3.5" fill="#dc2626" />
+<circle cx="175.76" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="199.70" cy="91.05" r="3.5" fill="#dc2626" />
+<circle cx="223.64" cy="123.55" r="3.5" fill="#dc2626" />
+<circle cx="247.58" cy="112.50" r="3.5" fill="#dc2626" />
+<circle cx="271.52" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="295.45" cy="145.00" r="3.5" fill="#dc2626" />
+<circle cx="319.39" cy="123.55" r="3.5" fill="#dc2626" />
+<circle cx="343.33" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="367.27" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="391.21" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="415.15" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="439.09" cy="221.05" r="3.5" fill="#dc2626" />
+<circle cx="463.03" cy="133.95" r="3.5" fill="#dc2626" />
+<circle cx="486.97" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="510.91" cy="91.05" r="3.5" fill="#dc2626" />
+<circle cx="534.85" cy="123.55" r="3.5" fill="#dc2626" />
+<circle cx="558.79" cy="112.50" r="3.5" fill="#dc2626" />
+<circle cx="582.73" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="606.67" cy="145.00" r="3.5" fill="#dc2626" />
+<circle cx="630.61" cy="123.55" r="3.5" fill="#dc2626" />
+<circle cx="654.55" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="678.48" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="702.42" cy="188.55" r="3.5" fill="#dc2626" />
+<circle cx="726.36" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="750.30" cy="123.55" r="3.5" fill="#dc2626" />
+<circle cx="774.24" cy="145.00" r="3.5" fill="#dc2626" />
+<circle cx="798.18" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="822.12" cy="166.45" r="3.5" fill="#dc2626" />
+<circle cx="846.06" cy="156.05" r="3.5" fill="#dc2626" />
+<circle cx="870.00" cy="318.55" r="3.5" fill="#dc2626" />
+<line x1="110" y1="370" x2="134" y2="370" stroke="#2563eb" stroke-width="3" />
+<text class="legend" x="142" y="374" text-anchor="start">Prompt overall</text>
+<line x1="260" y1="370" x2="284" y2="370" stroke="#dc2626" stroke-width="3" />
+<text class="legend" x="292" y="374" text-anchor="start">Response overall</text>
+<text class="small" x="720" y="370">Start: 3.00 / 3.67</text>
+<text class="small" x="720" y="388">Slut: 3.33 / 1.33</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<title>Normaliseret udvikling i prompt- og svarscore</title>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #1f2937; }
+.small { font-size: 12px; }
+.label { font-size: 14px; font-weight: 600; }
+.title { font-size: 20px; font-weight: 700; }
+.subtitle { font-size: 13px; fill: #4b5563; }
+.axis { stroke: #9ca3af; stroke-width: 1; }
+.grid { stroke: #e5e7eb; stroke-width: 1; }
+.panel { fill: #f8fafc; stroke: #d1d5db; stroke-width: 1; }
+.legend { font-size: 12px; }
+</style>
+<rect x="0" y="0" width="100%" height="100%" fill="#f3f4f6" />
+<text class="title" x="40" y="38">Normaliseret udvikling på tværs af grupper</text>
+<text class="subtitle" x="40" y="60">Fuldt optrukket linje = response overall. Stiplet linje = prompt overall. Alle forløb er omsat til 0-100% af længden.</text>
+<rect class="panel" x="90" y="90" width="840" height="340" rx="8" />
+<line class="grid" x1="90" y1="430.00" x2="930" y2="430.00" />
+<text class="small" x="80" y="434.00" text-anchor="end">1</text>
+<line class="grid" x1="90" y1="345.00" x2="930" y2="345.00" />
+<text class="small" x="80" y="349.00" text-anchor="end">2</text>
+<line class="grid" x1="90" y1="260.00" x2="930" y2="260.00" />
+<text class="small" x="80" y="264.00" text-anchor="end">3</text>
+<line class="grid" x1="90" y1="175.00" x2="930" y2="175.00" />
+<text class="small" x="80" y="179.00" text-anchor="end">4</text>
+<line class="grid" x1="90" y1="90.00" x2="930" y2="90.00" />
+<text class="small" x="80" y="94.00" text-anchor="end">5</text>
+<line class="grid" x1="90.00" y1="90" x2="90.00" y2="430" />
+<text class="small" x="90.00" y="448" text-anchor="middle">0%</text>
+<line class="grid" x1="174.00" y1="90" x2="174.00" y2="430" />
+<text class="small" x="174.00" y="448" text-anchor="middle">10%</text>
+<line class="grid" x1="258.00" y1="90" x2="258.00" y2="430" />
+<text class="small" x="258.00" y="448" text-anchor="middle">20%</text>
+<line class="grid" x1="342.00" y1="90" x2="342.00" y2="430" />
+<text class="small" x="342.00" y="448" text-anchor="middle">30%</text>
+<line class="grid" x1="426.00" y1="90" x2="426.00" y2="430" />
+<text class="small" x="426.00" y="448" text-anchor="middle">40%</text>
+<line class="grid" x1="510.00" y1="90" x2="510.00" y2="430" />
+<text class="small" x="510.00" y="448" text-anchor="middle">50%</text>
+<line class="grid" x1="594.00" y1="90" x2="594.00" y2="430" />
+<text class="small" x="594.00" y="448" text-anchor="middle">60%</text>
+<line class="grid" x1="678.00" y1="90" x2="678.00" y2="430" />
+<text class="small" x="678.00" y="448" text-anchor="middle">70%</text>
+<line class="grid" x1="762.00" y1="90" x2="762.00" y2="430" />
+<text class="small" x="762.00" y="448" text-anchor="middle">80%</text>
+<line class="grid" x1="846.00" y1="90" x2="846.00" y2="430" />
+<text class="small" x="846.00" y="448" text-anchor="middle">90%</text>
+<line class="grid" x1="930.00" y1="90" x2="930.00" y2="430" />
+<text class="small" x="930.00" y="448" text-anchor="middle">100%</text>
+<line class="axis" x1="90" y1="430" x2="930" y2="430" />
+<line class="axis" x1="90" y1="90" x2="90" y2="430" />
+<path d="M 90.00 260.00 L 174.00 183.50 L 258.00 229.63 L 342.00 250.37 L 426.00 220.45 L 510.00 208.01 L 594.00 225.83 L 678.00 250.37 L 762.00 265.89 L 846.00 215.57 L 930.00 184.63" fill="none" stroke="#1d4ed8" stroke-width="3" opacity="0.55" stroke-dasharray="6 4" />
+<path d="M 90.00 203.05 L 174.00 176.44 L 258.00 135.56 L 342.00 169.99 L 426.00 189.45 L 510.00 208.15 L 594.00 131.76 L 678.00 170.47 L 762.00 203.62 L 846.00 170.47 L 930.00 264.82" fill="none" stroke="#1d4ed8" stroke-width="3" opacity="1.0" />
+<path d="M 90.00 260.00 L 174.00 217.50 L 258.00 212.68 L 342.00 193.70 L 426.00 203.05 L 510.00 203.05 L 594.00 203.05 L 678.00 203.05 L 762.00 222.03 L 846.00 241.02 L 930.00 260.00" fill="none" stroke="#059669" stroke-width="3" opacity="0.55" stroke-dasharray="6 4" />
+<path d="M 90.00 189.45 L 174.00 203.47 L 258.00 203.33 L 342.00 203.33 L 426.00 184.35 L 510.00 179.82 L 594.00 175.00 L 678.00 179.82 L 762.00 156.02 L 846.00 156.02 L 930.00 137.03" fill="none" stroke="#059669" stroke-width="3" opacity="1.0" />
+<path d="M 90.00 260.00 L 174.00 231.57 L 258.00 226.06 L 342.00 222.32 L 426.00 212.68 L 510.00 226.85 L 594.00 241.02 L 678.00 228.55 L 762.00 203.05 L 846.00 203.05 L 930.00 203.05" fill="none" stroke="#7c3aed" stroke-width="3" opacity="0.55" stroke-dasharray="6 4" />
+<path d="M 90.00 203.05 L 174.00 187.62 L 258.00 164.63 L 342.00 151.48 L 426.00 155.22 L 510.00 179.67 L 594.00 193.02 L 678.00 191.60 L 762.00 166.33 L 846.00 160.55 L 930.00 160.55" fill="none" stroke="#7c3aed" stroke-width="3" opacity="1.0" />
+<path d="M 90.00 118.05 L 174.00 132.29 L 258.00 146.52 L 342.00 165.44 L 426.00 184.35 L 510.00 198.52 L 594.00 212.68 L 678.00 226.85 L 762.00 241.02 L 846.00 245.69 L 930.00 250.37" fill="none" stroke="#d97706" stroke-width="3" opacity="0.55" stroke-dasharray="6 4" />
+<path d="M 90.00 189.45 L 174.00 189.45 L 258.00 189.45 L 342.00 189.45 L 426.00 189.45 L 510.00 184.63 L 594.00 179.82 L 678.00 167.92 L 762.00 156.02 L 846.00 156.02 L 930.00 156.02" fill="none" stroke="#d97706" stroke-width="3" opacity="1.0" />
+<path d="M 90.00 203.05 L 174.00 225.83 L 258.00 241.02 L 342.00 226.06 L 426.00 214.61 L 510.00 222.03 L 594.00 241.02 L 678.00 237.28 L 762.00 222.32 L 846.00 204.98 L 930.00 212.68" fill="none" stroke="#dc2626" stroke-width="3" opacity="0.55" stroke-dasharray="6 4" />
+<path d="M 90.00 175.00 L 174.00 184.35 L 258.00 180.61 L 342.00 155.28 L 426.00 160.83 L 510.00 236.48 L 594.00 199.54 L 678.00 175.00 L 762.00 153.35 L 846.00 175.79 L 930.00 160.55" fill="none" stroke="#dc2626" stroke-width="3" opacity="1.0" />
+<path d="M 90.00 231.95 L 174.00 215.09 L 258.00 222.03 L 342.00 245.83 L 426.00 250.65 L 510.00 236.34 L 594.00 231.67 L 678.00 241.16 L 762.00 222.03 L 846.00 203.05 L 930.00 203.05" fill="none" stroke="#0f766e" stroke-width="3" opacity="0.55" stroke-dasharray="6 4" />
+<path d="M 90.00 345.00 L 174.00 250.51 L 258.00 193.70 L 342.00 212.54 L 426.00 198.52 L 510.00 158.42 L 594.00 146.67 L 678.00 137.32 L 762.00 151.48 L 846.00 175.00 L 930.00 170.18" fill="none" stroke="#0f766e" stroke-width="3" opacity="1.0" />
+<line x1="110" y1="460" x2="134" y2="460" stroke="#1d4ed8" stroke-width="3" />
+<text class="legend" x="142" y="464" text-anchor="start">Gruppe1 response</text>
+<line x1="260" y1="460" x2="284" y2="460" stroke="#059669" stroke-width="3" />
+<text class="legend" x="292" y="464" text-anchor="start">Gruppe2 response</text>
+<line x1="410" y1="460" x2="434" y2="460" stroke="#7c3aed" stroke-width="3" />
+<text class="legend" x="442" y="464" text-anchor="start">Gruppe3 response</text>
+<line x1="560" y1="460" x2="584" y2="460" stroke="#d97706" stroke-width="3" />
+<text class="legend" x="592" y="464" text-anchor="start">Gruppe4 response</text>
+<line x1="710" y1="460" x2="734" y2="460" stroke="#dc2626" stroke-width="3" />
+<text class="legend" x="742" y="464" text-anchor="start">Gruppe5 response</text>
+<line x1="860" y1="460" x2="884" y2="460" stroke="#0f766e" stroke-width="3" />
+<text class="legend" x="892" y="464" text-anchor="start">Gruppe6 response</text>
+<text class="small" x="110" y="485">Stiplet linje = prompt overall, fuldt optrukket linje = response overall.</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+  <style>
+    text { font-family: "Segoe UI", "DejaVu Sans", Arial, sans-serif; fill: #1f2937; }
+    .title { font-size: 34px; font-weight: 700; }
+    .subtitle { font-size: 20px; fill: #374151; }
+    .axis { stroke: #9ca3af; stroke-width: 2; }
+    .grid { stroke: #e5e7eb; stroke-width: 1; }
+    .label { font-size: 18px; }
+    .tick { font-size: 16px; fill: #4b5563; }
+    .avg { stroke: #6b7280; stroke-width: 2; stroke-dasharray: 8 6; }
+    .line { stroke: #9ca3af; stroke-width: 3; }
+    .first { fill: #2563eb; }
+    .last { fill: #059669; }
+    .deltaPos { font-size: 16px; fill: #047857; font-weight: 600; }
+    .deltaNeg { font-size: 16px; fill: #b91c1c; font-weight: 600; }
+    .deltaZero { font-size: 16px; fill: #6b7280; font-weight: 600; }
+    .legend { font-size: 16px; }
+  </style>
+
+  <rect x="0" y="0" width="1400" height="760" fill="#f9fafb"/>
+  <text class="title" x="60" y="60">Figur f. Udvikling i response overall fra første til sidste respons pr. gruppe</text>
+  <text class="subtitle" x="60" y="92">Punkterne viser første (blå) og sidste (grøn) respons. Stiplede linje markerer samlet gennemsnit: 3,96.</text>
+
+  <!-- Plot area -->
+  <rect x="120" y="140" width="1120" height="500" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+
+  <!-- Horizontal grid and ticks for scale 1-5 -->
+  <line class="grid" x1="120" y1="640" x2="1240" y2="640"/>
+  <line class="grid" x1="120" y1="515" x2="1240" y2="515"/>
+  <line class="grid" x1="120" y1="390" x2="1240" y2="390"/>
+  <line class="grid" x1="120" y1="265" x2="1240" y2="265"/>
+  <line class="grid" x1="120" y1="140" x2="1240" y2="140"/>
+
+  <line class="axis" x1="120" y1="640" x2="1240" y2="640"/>
+  <line class="axis" x1="120" y1="140" x2="120" y2="640"/>
+
+  <text class="tick" x="88" y="645">1</text>
+  <text class="tick" x="88" y="520">2</text>
+  <text class="tick" x="88" y="395">3</text>
+  <text class="tick" x="88" y="270">4</text>
+  <text class="tick" x="88" y="145">5</text>
+
+  <!-- Average line (3.96 -> y=270) -->
+  <line class="avg" x1="120" y1="270" x2="1240" y2="270"/>
+  <text class="tick" x="1250" y="275">Gennemsnit 3,96</text>
+
+  <!-- Group 1 -->
+  <line class="line" x1="200" y1="306" x2="200" y2="598"/>
+  <circle class="first" cx="200" cy="306" r="9"/>
+  <circle class="last" cx="200" cy="598" r="9"/>
+  <text class="deltaNeg" x="216" y="452">-2,34</text>
+  <text class="label" x="180" y="675">G1</text>
+
+  <!-- Group 2 -->
+  <line class="line" x1="360" y1="286" x2="360" y2="181"/>
+  <circle class="first" cx="360" cy="286" r="9"/>
+  <circle class="last" cx="360" cy="181" r="9"/>
+  <text class="deltaPos" x="376" y="240">+0,84</text>
+  <text class="label" x="340" y="675">G2</text>
+
+  <!-- Group 3 -->
+  <line class="line" x1="520" y1="306" x2="520" y2="244"/>
+  <circle class="first" cx="520" cy="306" r="9"/>
+  <circle class="last" cx="520" cy="244" r="9"/>
+  <text class="deltaPos" x="536" y="279">+0,50</text>
+  <text class="label" x="500" y="675">G3</text>
+
+  <!-- Group 4 -->
+  <line class="line" x1="680" y1="286" x2="680" y2="286"/>
+  <circle class="first" cx="680" cy="286" r="9"/>
+  <circle class="last" cx="680" cy="286" r="9"/>
+  <text class="deltaZero" x="696" y="281">0,00</text>
+  <text class="label" x="660" y="675">G4</text>
+
+  <!-- Group 5 -->
+  <line class="line" x1="840" y1="265" x2="840" y2="244"/>
+  <circle class="first" cx="840" cy="265" r="9"/>
+  <circle class="last" cx="840" cy="244" r="9"/>
+  <text class="deltaPos" x="856" y="252">+0,17</text>
+  <text class="label" x="820" y="675">G5</text>
+
+  <!-- Group 6 -->
+  <line class="line" x1="1000" y1="515" x2="1000" y2="244"/>
+  <circle class="first" cx="1000" cy="515" r="9"/>
+  <circle class="last" cx="1000" cy="244" r="9"/>
+  <text class="deltaPos" x="1016" y="384">+2,17</text>
+  <text class="label" x="980" y="675">G6</text>
+
+  <!-- Legend -->
+  <circle class="first" cx="1130" cy="706" r="8"/>
+  <text class="legend" x="1146" y="711">Første respons</text>
+  <circle class="last" cx="1280" cy="706" r="8"/>
+  <text class="legend" x="1296" y="711">Sidste respons</text>
+</svg>
